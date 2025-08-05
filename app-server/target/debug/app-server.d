@@ -1,0 +1,1 @@
+C:\Users\admin\Desktop\Rust-2\app-server\target\debug\app-server.exe: C:\Users\admin\Desktop\Rust-2\app-server\src\db.rs C:\Users\admin\Desktop\Rust-2\app-server\src\handlers.rs C:\Users\admin\Desktop\Rust-2\app-server\src\main.rs C:\Users\admin\Desktop\Rust-2\app-server\src\models.rs C:\Users\admin\Desktop\Rust-2\app-server\src\routes.rs
